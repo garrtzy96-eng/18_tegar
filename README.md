@@ -1,0 +1,2 @@
+# 18_tegar
+python
